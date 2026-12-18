@@ -13,6 +13,15 @@ Behavioral guidelines to reduce common LLM coding mistakes. Merge with project-s
 - **Roles:** `investor` | `admin`
 - **Key flows:** Browse listings → Sign NDA → Place bid → Admin reviews bid → Documents uploaded
 
+## Project profile
+
+### Imported skills
+
+| Skill | Source | Imported |
+|---|---|---|
+| `supabase-sql-apply` | `~/Brain/library/supabase-sql-apply` | 2026-12-18 |
+| `autonomous-e2e` | `~/Brain/library/autonomous-e2e` | 2026-12-18 |
+
 <!-- BEGIN:brain:coding-discipline v1 — managed by ~/Brain; do not edit here, propose changes in the Brain -->
 ## 1. Think Before Coding
 
